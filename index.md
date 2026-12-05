@@ -52,7 +52,7 @@
 | 11/15 | [우린 물러서지 않으리](https://youtu.be/mPjM5u1fGAA?si=LE6TS-VUvMuAgbk3) | [주 오셔서 구하시리](https://youtu.be/Nb04BeFxN_I?si=Uhzk127pEzN4PPrA) | - |
 | 11/22 | [좋으신 하나님 앞에](https://youtu.be/nPBFflGC2hc?si=ZvtjD8ZQrvCRXdU0) | - | - |
 | 11/29 | [돌아서지 않으리](https://www.youtube.com/watch?v=5Ea_89RMyIo) | [주와 함께 걸어가네](https://youtu.be/ApHcXxQPSC4?si=MbYA8e53ZtaOZTAY) | - |
-| 12/6  | [기뻐하고 엎드려 경배하라](https://youtu.be/vyCjMEUeK70?si=bi2Z3-ItsFWJBner) |. [광야를 지나며](https://youtu.be/1UBsTYjh91Y?si=GPaOKvvNEq_zAmCX) | - |
+| 12/6  | [기뻐하고 엎드려 경배하라](https://youtu.be/vyCjMEUeK70?si=bi2Z3-ItsFWJBner) | [광야를 지나며](https://youtu.be/1UBsTYjh91Y?si=GPaOKvvNEq_zAmCX) | - |
 
 * [2025년도 찬양 모음](2025worship.md)
 * [2024년도 찬양 모음](2024worship.md)
